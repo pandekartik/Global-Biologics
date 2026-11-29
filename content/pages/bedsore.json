@@ -13,42 +13,11 @@
     "subtitle": "A serious concern in long-term care",
     "text": "\tPressure injuries are a significant concern for bedridden, elderly, paralysed and mobility-limited individuals. Prolonged pressure can compromise skin integrity, making appropriate skin care, hygiene and protection essential."
   },
-  "scenarios": [
-    {
-      "heading": "Indian Scenario",
-      "items": [
-        {
-          "stat": "140M+",
-          "description": "Elderly population are increasingly affected."
-        },
-        {
-          "stat": "10-25%",
-          "description": "Bedridden patients develop bed sores and high burden of stroke, paralysis & diabetes-related immobility. Low awareness in home care settings."
-        }
-      ]
-    },
-    {
-      "heading": "Global Scenario",
-      "items": [
-        {
-          "stat": "700M",
-          "description": "People are at risk of bed sores globally."
-        },
-        {
-          "stat": "8-23%",
-          "description": "Hospitalized patients develop pressure ulcers and increase the risk of infection, morbidity & hospital stay."
-        },
-        {
-          "stat": "25-30%",
-          "description": "Prevalence of bed sores in long-term care settings and high economic burden on healthcare systems."
-        }
-      ]
-    }
-  ],
+  "scenarios": [],
   "atRisk": {
-    "eyebrow": "WHO IS AT RISK?",
-    "heading": "Designed for patients at risk of prolonged immobility and skin breakdown.",
-    "subheading": "Why special care is needed?",
+    "eyebrow": "",
+    "heading": "",
+    "subheading": "",
     "patients": [
       "BEDRIDDEN PATIENTS.",
       "ELDERLY INDIVIDUALS.",
