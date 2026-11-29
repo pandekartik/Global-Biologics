@@ -5,28 +5,43 @@
     "badge": "COMPLETE CARE FOR PRESSURE-PRONE SKIN",
     "title": "TWARABiO™",
     "subtitle": "Advanced Herbal Care for Pressure-Prone Skin",
-    "heroImage": "/images/bedsore-hero.png",
+    "heroImage": "",
     "logoImage": "/images/twarabio-logo.jpg"
   },
   "intro": {
-    "title": "The Growing burden of bed sores",
-    "subtitle": "A SILENT & SERIOUS HEALTHCARE CHALLENGE",
-    "text": "Bed sores (pressure ulcers) are major yet under-recognized healthcare problem affecting millions worldwide. They develop due to prolonged pressure on skin, especially in bedridden, elderly, paralysed, and critically ill patients."
+    "title": "The Challenge of Pressure-Prone Skin",
+    "subtitle": "A serious concern in long-term care",
+    "text": "\tPressure injuries are a significant concern for bedridden, elderly, paralysed and mobility-limited individuals. Prolonged pressure can compromise skin integrity, making appropriate skin care, hygiene and protection essential."
   },
   "scenarios": [
     {
       "heading": "Indian Scenario",
       "items": [
-        { "stat": "140M+", "description": "Elderly population are increasingly affected." },
-        { "stat": "10-25%", "description": "Bedridden patients develop bed sores and high burden of stroke, paralysis & diabetes-related immobility. Low awareness in home care settings." }
+        {
+          "stat": "140M+",
+          "description": "Elderly population are increasingly affected."
+        },
+        {
+          "stat": "10-25%",
+          "description": "Bedridden patients develop bed sores and high burden of stroke, paralysis & diabetes-related immobility. Low awareness in home care settings."
+        }
       ]
     },
     {
       "heading": "Global Scenario",
       "items": [
-        { "stat": "700M", "description": "People are at risk of bed sores globally." },
-        { "stat": "8-23%", "description": "Hospitalized patients develop pressure ulcers and increase the risk of infection, morbidity & hospital stay." },
-        { "stat": "25-30%", "description": "Prevalence of bed sores in long-term care settings and high economic burden on healthcare systems." }
+        {
+          "stat": "700M",
+          "description": "People are at risk of bed sores globally."
+        },
+        {
+          "stat": "8-23%",
+          "description": "Hospitalized patients develop pressure ulcers and increase the risk of infection, morbidity & hospital stay."
+        },
+        {
+          "stat": "25-30%",
+          "description": "Prevalence of bed sores in long-term care settings and high economic burden on healthcare systems."
+        }
       ]
     }
   ],
@@ -70,7 +85,12 @@
     "eyebrow": "OUR SOLUTION",
     "heading": "Introducing TwaraBio™ Bed Sore Protocol",
     "description": "A range of herbal products that can be used individually or in combination, based on patient condition and care needs.",
-    "productSlugs": ["twarabio-skincare-lotion", "twarabio-cleansing-liquid", "twarabio-skincare-oil", "twarabio-dusting-powder"]
+    "productSlugs": [
+      "twarabio-skincare-lotion",
+      "twarabio-cleansing-liquid",
+      "twarabio-skincare-oil",
+      "twarabio-dusting-powder"
+    ]
   },
   "careInstructions": {
     "steps": [
@@ -98,15 +118,35 @@
     "eyebrow": "WHY TWARABiO™?",
     "heading": "Four Reasons We Are Different",
     "cards": [
-      { "title": "Herbal & Clinically Relevant", "text": "Inspired by traditional botanical knowledge and adapted for modern care needs." },
-      { "title": "Steroid Free & Gentle", "text": "Suitable for long-term use and safe for fragile and elderly skin." },
-      { "title": "Flexible Usage Approach", "text": "Not a rigid protocol, use based on patient condition." },
-      { "title": "Real Care Settings", "text": "Easy for caregivers and suitable for hospital & home use." }
+      {
+        "title": "Herbal & Clinically Relevant",
+        "text": "Inspired by traditional botanical knowledge and adapted for modern care needs."
+      },
+      {
+        "title": "Steroid Free & Gentle",
+        "text": "Suitable for long-term use and safe for fragile and elderly skin."
+      },
+      {
+        "title": "Flexible Usage Approach",
+        "text": "Not a rigid protocol, use based on patient condition."
+      },
+      {
+        "title": "Real Care Settings",
+        "text": "Easy for caregivers and suitable for hospital & home use."
+      }
     ]
   },
   "testimonials": {
     "heading": "Clinical Validation & People Stories",
-    "testimonialSlugs": ["dr-marcus-thorne", "physio-neha-rai", "clinical-partner-samir"],
-    "videoSlugs": ["sarah-mitchell", "rajesh-kumar", "priya-sharma"]
+    "testimonialSlugs": [
+      "dr-marcus-thorne",
+      "physio-neha-rai",
+      "clinical-partner-samir"
+    ],
+    "videoSlugs": [
+      "sarah-mitchell",
+      "rajesh-kumar",
+      "priya-sharma"
+    ]
   }
 }
