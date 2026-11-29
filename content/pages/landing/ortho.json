@@ -9,9 +9,15 @@
       "type": "hero",
       "eyebrow": "Orthopedic Care Range",
       "title": "Advanced Musculoskeletal Solutions",
-      "description": "Safe and scalable orthopedic support using scientifically validation natural formulations.",
-      "primaryCta": { "label": "View Products", "href": "/#products" },
-      "secondaryCta": { "label": "Home", "href": "/" }
+      "description": "",
+      "primaryCta": {
+        "label": "View Products",
+        "href": "/#products"
+      },
+      "secondaryCta": {
+        "label": "Home",
+        "href": "/"
+      }
     }
   ]
 }
