@@ -1,13 +1,9 @@
 {
-  "slug": "persons-with-disability",
-  "label": "Persons with Disability",
-  "title": "Accessibility-led Support",
-  "summary": "Page structures and products that can expand to accessibility-focused care.",
-  "description": "Scalable, convenient systems for patient daily routines.",
-  "bullets": [
-    "Supportive routes",
-    "Editorially reusable content",
-    "Template-based scaling"
-  ],
-  "featured": true
+  "slug": "",
+  "label": "",
+  "title": "",
+  "summary": "",
+  "description": "",
+  "bullets": [],
+  "featured": false
 }
