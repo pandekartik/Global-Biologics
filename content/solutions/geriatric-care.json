@@ -1,13 +1,9 @@
 {
-  "slug": "geriatric-care",
-  "label": "Geriatric Care",
-  "title": "Geriatric Care",
-  "summary": "Condition-specific herbal care for older adults.",
-  "description": "Focus on sensitive and aged epidermal layer management.",
-  "bullets": [
-    "Gentle topical use",
-    "Long-term suitability",
-    "Reusable landing page content"
-  ],
-  "featured": true
+  "slug": "",
+  "label": "",
+  "title": "",
+  "summary": "",
+  "description": "",
+  "bullets": [],
+  "featured": false
 }
